@@ -111,8 +111,8 @@ h2{font-size:clamp(30px,8.6cqi,36px);line-height:1.14;letter-spacing:-.045em}
 .bg{height:calc(var(--bh)*250/192);width:auto;margin-block:calc(var(--bh)*-29/192)}
 .bnote{margin:2px 0 0;font-size:13px;color:var(--ink2);letter-spacing:-.01em}
 @container (min-width:760px){.hero .badges,.cta .badges{--bh:56px}}
-/* 360 미만: 배지 크기는 그대로(가이드), 한 줄에 안 들어가면 두 줄로 */
-@container (max-width:359px){.badges{flex-wrap:wrap;row-gap:12px}}
+/* 360 미만: 배지 크기는 그대로(가이드), 한 줄에 안 들어가면 두 줄로(Google Play PNG 음수 여백 감안, 보이는 간격 ≈ 높이 1/4) */
+@container (max-width:359px){.badges{flex-wrap:wrap;row-gap:20px}}
 
 /* ===== 티타늄 폰(앞면 유리 반사) ===== */
 .ph{position:relative;width:100%;border-radius:13% 13% 0 0/6% 6% 0 0;padding:2.2% 2.2% 0;
