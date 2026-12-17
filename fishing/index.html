@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>낚시 매니저</title>
-<meta name="description" content="바람·파도·수온·물때를 실시간으로. 바다와 민물, 출조 계획부터 기록·안전까지 한 앱에서 — 낚시 매니저. App Store · Google Play 출시 예정.">
+<meta name="description" content="바람·파도·수온·물때를 실시간으로. 바다와 민물, 출조 계획부터 기록·안전까지 한 앱에서 — 낚시 매니저. 지금 App Store에서 받을 수 있어요(Google Play 출시 예정).">
 <meta name="theme-color" content="#f6f0e4">
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -86,6 +86,13 @@ header.solid{background:rgba(246,240,228,.96);border-bottom:1px solid var(--line
 .film video{width:100%;height:100%;object-fit:cover}
 .snd{position:absolute;right:16px;bottom:16px;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:rgba(255,253,248,.85);border:1px solid var(--line);backdrop-filter:blur(10px);font:500 13px var(--sans)}
 .snd svg{width:18px;height:18px}
+.film.yt{aspect-ratio:9/16;width:min(100%,380px,max(170px,calc((100svh - 230px)*9/16)));max-width:none;margin-left:auto;margin-right:auto;background:#0d1418}
+.film.yt .ytgo{position:absolute;inset:0;display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer}
+.film.yt .ytgo img{width:100%;height:100%;object-fit:cover}
+.film.yt .ytpl{position:absolute;left:50%;bottom:16%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px 0 14px;border-radius:999px;background:rgba(255,253,248,.92);border:1px solid var(--line);color:#1c2a33;font:500 14px var(--sans);white-space:nowrap;box-shadow:0 12px 30px -12px rgba(0,0,0,.5)}
+.film.yt .ytpl i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#2f8fa5;color:#fff}.film.yt .ytpl svg{width:12px;height:12px;margin-left:2px}
+.film.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.filmcap a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .filmcap{display:flex;justify-content:space-between;gap:16px;margin-top:14px;color:var(--mute);font-size:13px;flex-wrap:wrap}
 .ctl{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;display:flex;align-items:center;gap:10px;background:linear-gradient(180deg,rgba(20,26,30,0),rgba(20,26,30,.55));color:#fff;font:500 12px var(--sans);opacity:1;transition:opacity .4s}.film.idle .ctl{opacity:0}.film:hover .ctl,.film:focus-within .ctl{opacity:1}.ctl button{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;flex:none}.ctl button:hover{background:rgba(255,255,255,.14)}.ctl svg{width:20px;height:20px}.ctl .tm{font-variant-numeric:tabular-nums;white-space:nowrap;opacity:.9}.seek{position:relative;flex:1;height:44px;cursor:pointer;touch-action:none}.seek .tr{position:absolute;left:0;right:0;top:50%;height:3px;margin-top:-1.5px;border-radius:2px;background:rgba(255,255,255,.25)}.seek .bf,.seek .pl{position:absolute;left:0;top:0;bottom:0;border-radius:2px;transform-origin:0 50%;width:100%;transform:scaleX(0)}.seek .bf{background:rgba(255,255,255,.35)}.seek .pl{background:linear-gradient(90deg,#7cc3d1,#bfe6ee)}.seek .th{position:absolute;top:50%;left:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(124,195,209,.35);will-change:transform}.seek .ch{position:absolute;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;display:grid;place-items:center}.seek .ch i{width:5px;height:5px;border-radius:50%;background:#efd9a8}.seek .ch span,.seek .pv{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);padding:4px 8px;border-radius:6px;background:rgba(20,26,30,.85);white-space:nowrap;font-size:11px;opacity:0;pointer-events:none;transition:opacity .2s}.seek .ch:hover span{opacity:1}.seek .pv{bottom:24px}.seek.drag .pv{opacity:1}@media (max-width:600px){.ctl{gap:4px;padding:22px 6px 6px}.ctl .tm{font-size:11px}.ctl .fs{display:none}}
 /* 고정 상황판 */
@@ -161,6 +168,7 @@ dialog img{width:100%;border-radius:4px;box-shadow:0 40px 80px -20px #000}dialog
 .end{text-align:center;padding:clamp(56px,8vw,100px) 0 40px}.end img.ic{width:96px;height:96px;border-radius:50%;margin:0 auto;box-shadow:0 30px 60px -20px rgba(60,40,20,.5)}
 .stores{display:flex;justify-content:center;gap:12px;margin-top:32px;flex-wrap:wrap}
 .store{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px;border-radius:14px;border:1px solid rgba(28,42,51,.2);background:rgba(255,255,255,.55);font:500 15px var(--sans)}.store svg{width:20px;height:20px}
+.store.on{border-color:rgba(47,143,165,.55);background:#fff;box-shadow:0 10px 24px -14px rgba(28,42,51,.45)}.store.on b{font-weight:600}
 .soonline{margin-top:14px;font:500 13px var(--sans);letter-spacing:.32em;color:var(--brass)}
 footer{padding:36px 0 56px;color:var(--mute);font-size:12px;text-align:center;line-height:1.9}footer a{text-decoration:underline;text-underline-offset:3px}
 /* ── 폭별 전용 배열 (41차 LAND-RESP) ── 폰 ≤699 · 폴드·태블릿 700~1099 · 노트북 1100~1439 · 넓은 PC 1440+ */
@@ -207,14 +215,11 @@ footer{padding:36px 0 56px;color:var(--mute);font-size:12px;text-align:center;li
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.mask>span{transform:none}.hero .lead,.chip{opacity:1;transform:none}.fan figure{opacity:1}}
 </style>
-<style>#hapchip{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + max(40px, 9svh));transform:translate(-50%,0);z-index:9999;display:none;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(20,22,32,.78);color:#fff;font:600 14px/1.2 -apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.22);transition:opacity .35s ease,transform .35s ease}#hapchip.on{display:inline-flex}#hapchip.bye{opacity:0;transform:translate(-50%,12px)}#hapchip i{width:8px;height:8px;border-radius:50%;background:#7cd4ff;box-shadow:0 0 0 4px rgba(124,212,255,.25)}@media (prefers-reduced-motion:reduce){#hapchip{transition:none}}</style><script>(function(){try{if(!('vibrate' in navigator)||!matchMedia('(pointer:coarse)').matches)return;var done=false;function go(){if(done)return;done=true;try{navigator.vibrate(18)}catch(e){}var c=document.getElementById('hapchip');if(c){c.classList.add('bye');setTimeout(function(){c.remove()},400)}}document.addEventListener('DOMContentLoaded',function(){var c=document.createElement('button');c.id='hapchip';c.type='button';c.innerHTML='<i></i>화면을 한 번 톡 — 진동 효과 켜기';document.body.appendChild(c);setTimeout(function(){if(!done)c.classList.add('on')},900);});document.addEventListener('click',go,{capture:true,once:true});}catch(e){}})();</script><meta property="og:type" content="website"><meta property="og:site_name" content="우리가족 매니저 · 한국사 매니저 · 보카매니저"><meta property="og:title" content="낚시 매니저"><meta property="og:description" content="바람·파도·수온·물때를 실시간으로. 바다와 민물, 출조 계획부터 기록·안전까지 한 앱에서 — 낚시 매니저. App Store · Google Play 출시 예정."><meta property="og:url" content="https://hcyang572-gif.github.io/apps/fishing/"><meta property="og:image" content="https://hcyang572-gif.github.io/apps/og/fishing.png"><meta property="og:image:width" content="512"><meta property="og:image:height" content="512"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://hcyang572-gif.github.io/apps/og/fishing.png"><meta property="og:image:alt" content="낚시 매니저 — 바람·파도·수온·물때를 실시간으로. 바다와 민물, 출조 계획부터 기록·안전까지 한 앱에서 — 낚시 매니저. App Store · Google Play 출시 예정."><link rel="canonical" href="https://hcyang572-gif.github.io/apps/fishing/"></head>
+<style>#hapchip{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + max(40px, 9svh));transform:translate(-50%,0);z-index:9999;display:none;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(20,22,32,.78);color:#fff;font:600 14px/1.2 -apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.22);transition:opacity .35s ease,transform .35s ease}#hapchip.on{display:inline-flex}#hapchip.bye{opacity:0;transform:translate(-50%,12px)}#hapchip i{width:8px;height:8px;border-radius:50%;background:#7cd4ff;box-shadow:0 0 0 4px rgba(124,212,255,.25)}@media (prefers-reduced-motion:reduce){#hapchip{transition:none}}</style><script>(function(){try{if(!('vibrate' in navigator)||!matchMedia('(pointer:coarse)').matches)return;var done=false;function go(){if(done)return;done=true;try{navigator.vibrate(18)}catch(e){}var c=document.getElementById('hapchip');if(c){c.classList.add('bye');setTimeout(function(){c.remove()},400)}}document.addEventListener('DOMContentLoaded',function(){var c=document.createElement('button');c.id='hapchip';c.type='button';c.innerHTML='<i></i>화면을 한 번 톡 — 진동 효과 켜기';document.body.appendChild(c);setTimeout(function(){if(!done)c.classList.add('on')},900);});document.addEventListener('click',go,{capture:true,once:true});}catch(e){}})();</script><meta property="og:type" content="website"><meta property="og:site_name" content="우리가족 매니저 · 한국사 매니저 · 보카매니저"><meta property="og:title" content="낚시 매니저"><meta property="og:description" content="바람·파도·수온·물때를 실시간으로. 바다와 민물, 출조 계획부터 기록·안전까지 한 앱에서 — 낚시 매니저. 지금 App Store에서 받을 수 있어요(Google Play 출시 예정)."><meta property="og:url" content="https://hcyang572-gif.github.io/apps/fishing/"><meta property="og:image" content="https://hcyang572-gif.github.io/apps/og/fishing.png"><meta property="og:image:width" content="512"><meta property="og:image:height" content="512"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://hcyang572-gif.github.io/apps/og/fishing.png"><meta property="og:image:alt" content="낚시 매니저 — 바람·파도·수온·물때를 실시간으로. 바다와 민물, 출조 계획부터 기록·안전까지 한 앱에서 — 낚시 매니저. 지금 App Store에서 받을 수 있어요(Google Play 출시 예정)."><link rel="canonical" href="https://hcyang572-gif.github.io/apps/fishing/"></head>
 <body>
 <script id="VIDEO_CONFIG">
 /* ⭐ 영상 슬롯 — 승인본으로 바꿀 때는 이 설정의 경로만 고친다 */
 window.FM_VIDEO = {
-  intro: { chapters: [[5,'바다 상황판'],[42,'원형 다이얼'],[50,'물때 · 출조 계획'],[64.5,'준비물 · 현장'],[77,'판별 · 조과 카드'],[88.5,'만선 · 기록'],[108,'수족관'],[120.5,'민물 · 안전']],
-           src: 'media/fishing_intro.mp4', webm: 'media/fishing_intro.webm', hd: 'media/fishing_intro_1080.mp4', hdWebm: 'media/fishing_intro_1080.webm',
-           poster: 'media/fishing_intro_poster.jpg', credit: '«Carefree» Kevin MacLeod (incompetech.com) · CC BY 4.0' },
   demo:  { chapters: [[5,'바람 흐름'],[28.5,'파도 · 수온'],[46.5,'밤 화면'],[58,'장소 다이얼'],[87.5,'물때 · 예보'],[109,'출조 계획 카드'],[136.5,'준비물 · 현장'],[149.5,'판별 · 조과 카드'],[187,'만선'],[201.5,'수첩 · 통계 · 도감'],[229,'수족관'],[256.5,'민물 · 안전']],
            src: 'media/fishing_demo.mp4', webm: 'media/fishing_demo.webm', hd: 'media/fishing_demo_1080.mp4', hdWebm: 'media/fishing_demo_1080.webm',
            poster: 'media/fishing_demo_poster.jpg', credit: '«Carefree» · «Easy Lemon» · «Lobby Time» Kevin MacLeod (incompetech.com) · CC BY 4.0' }
@@ -222,7 +227,7 @@ window.FM_VIDEO = {
 </script>
 <div id="sky" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
 <nav id="pbar" aria-label="섹션 이동"><div id="prog"></div><canvas id="pfish" width="140" height="80" aria-hidden="true"></canvas></nav>
-<header id="hd"><a class="brand" href="#top" data-hap="btn"><img src="img/icon.png" alt="">낚시 매니저</a><span class="soon">출시 예정</span></header>
+<header id="hd"><a class="brand" href="#top" data-hap="btn"><img src="img/icon.png" alt="">낚시 매니저</a><a class="soon" href="https://apps.apple.com/kr/app/id6824533744" target="_blank" rel="noopener" data-hap="btn" aria-label="App Store에서 낚시 매니저 받기">App Store</a></header>
 <button id="hap" type="button"><i></i><span>화면을 한 번 톡 — 진동 효과 켜기</span></button>
 
 <main id="top">
@@ -252,9 +257,8 @@ window.FM_VIDEO = {
   <div class="wrap">
     <div class="eyebrow rv">소개 영상</div>
     <h2 class="rv d1"><span class="mask"><span>살아 움직이는 바다를</span></span><span class="mask"><span><b>그대로 담았습니다</b></span></span></h2>
-    <div class="film rv d2" style="margin-top:28px"><video id="vIntro" muted playsinline preload="none" aria-label="낚시 매니저 소개 영상"></video>
-      <div class="ctl" data-for="vIntro"></div></div>
-    <div class="filmcap"><span>실제 앱 화면 녹화(에뮬레이터)</span><span id="cIntro"></span></div>
+    <div class="film yt rv d2" style="margin-top:28px"><button type="button" class="ytgo" data-yt="P-_15kZN8fI" data-hap="btn" aria-label="낚시 매니저 홍보 영상 재생"><img src="img/promo_poster.webp" alt="" loading="lazy"><span class="ytpl"><i><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="currentColor"/></svg></i>홍보 영상 보기</span></button></div>
+    <div class="filmcap"><span>실제 앱 화면 · <a href="https://www.youtube.com/watch?v=P-_15kZN8fI" target="_blank" rel="noopener">YouTube에서 보기</a></span><span>음악 «Gymnopédie No. 1» Kevin MacLeod · CC BY 4.0</span></div>
   </div>
 </section>
 
@@ -315,10 +319,10 @@ window.FM_VIDEO = {
   <img class="ic rv" src="img/icon.png" alt="낚시 매니저 아이콘">
   <h2 class="rv d1" style="margin-top:28px">바다와 민물,<br><b>오늘의 물을 한눈에</b></h2>
   <div class="stores rv d2">
-    <span class="store" aria-label="App Store 출시 예정"><svg viewBox="0 0 24 24" fill="#1c2a33"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.9-3-.8c-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 6.9 1.2 9.2.8 1.1 1.7 2.3 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.7zM14.1 5.5c.6-.8 1.1-1.8 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.3z"/></svg>App Store</span>
+    <a class="store on" href="https://apps.apple.com/kr/app/id6824533744" target="_blank" rel="noopener" data-hap="btn" aria-label="App Store에서 낚시 매니저 받기"><svg viewBox="0 0 24 24" fill="#1c2a33"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.9-3-.8c-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 6.9 1.2 9.2.8 1.1 1.7 2.3 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.7zM14.1 5.5c.6-.8 1.1-1.8 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.3z"/></svg><b>App Store</b></a>
     <span class="store" aria-label="Google Play 출시 예정"><svg viewBox="0 0 20 22"><path d="M1 1l11 10L1 21z" fill="#2f8fa5"/><path d="M1 1l15 8.5-4 1.5z" fill="#a8803f"/><path d="M1 21l15-8.5-4-1.5z" fill="#7cc3d1"/></svg>Google Play</span>
   </div>
-  <div class="soonline rv d3">출시 예정</div>
+  <div class="soonline rv d3">Google Play 출시 예정</div>
 </div></section>
 </main>
 <footer><div class="wrap"><a href="../">다른 앱 보기</a> · <a href="https://fishing-mgr-hcyang-20260904.web.app/privacy">개인정보처리방침</a> · 문의 hcyang572@gmail.com<br>화면은 실제 앱을 녹화한 것입니다 · 음악 Kevin MacLeod (incompetech.com), CC BY 4.0<br>© 2026 HC.YANG</div></footer>
@@ -401,7 +405,11 @@ function slot(id,cfg,cap){ var v=document.getElementById(id); if(!v||!cfg) retur
   v._up=function(){ if(!cfg.hd||v.dataset.hd==='1') return; v.dataset.hd='1'; v.dataset.src=vpick(cfg,true); if(!v.src) return; var t=v.currentTime, p=!v.paused;
     v.addEventListener('loadedmetadata',function f(){ v.removeEventListener('loadedmetadata',f); try{ v.currentTime=t; }catch(e){} if(p) v.play().catch(function(){}); }); v.src=v.dataset.src; };
   if(IO) new IntersectionObserver(function(es){ if(v.user) return; if(es[0].isIntersecting){ if(!v.src) v.src=v.dataset.src; v.play().catch(function(){}); } else v.pause(); },{threshold:.45}).observe(v); }
-slot('vIntro',C.intro,'cIntro'); slot('vDemo',C.demo,'cDemo');
+slot('vDemo',C.demo,'cDemo');
+/* 승인 홍보 영상(YouTube 세로) — 누르면 그 자리에서 재생, 막히면 «YouTube에서 보기» 줄로 */
+document.querySelectorAll('.ytgo').forEach(function(b){ b.addEventListener('click',function(){ var id=b.dataset.yt, f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0'; f.title='낚시 매니저 홍보 영상'; f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture'; f.allowFullscreen=true; f.referrerPolicy='strict-origin-when-cross-origin';
+  b.parentNode.appendChild(f); b.remove(); }); });
 
 
 /* ── 영상 조작 막대: 끌어서 위치 이동·장 점·시간·재생·소리·전체 화면·키보드. 사용자가 손대면 스크롤 자동 재생이 덮어쓰지 않는다 ── */
